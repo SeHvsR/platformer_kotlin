@@ -1,3 +1,85 @@
-[gd_scene format=3 uid="uid://bms6xrpguxo8u"]
+[gd_scene format=4 uid="uid://bms6xrpguxo8u"]
+
+[ext_resource type="Texture2D" uid="uid://d4ifwo2phti7n" path="res://assets/tilesets/Earth_Left 1.png" id="1_ya4ey"]
+[ext_resource type="Texture2D" uid="uid://dfi2ye341jgf7" path="res://assets/tilesets/Earth_center1.png" id="2_eb6dy"]
+[ext_resource type="Texture2D" uid="uid://dkkig6ssa5ufn" path="res://assets/tilesets/Earth_riht1.png" id="3_trceg"]
+[ext_resource type="Texture2D" uid="uid://b2xyemvmotuqu" path="res://assets/tilesets/Earth_right2.png" id="4_a8y0u"]
+[ext_resource type="Texture2D" uid="uid://dic204oa1t3xr" path="res://assets/tilesets/Earth_right3.png" id="5_jkv2x"]
+[ext_resource type="Texture2D" uid="uid://nauxllben4ui" path="res://assets/tilesets/Earth_center3.png" id="6_jbj1t"]
+[ext_resource type="Texture2D" uid="uid://dywrqev7684m8" path="res://assets/tilesets/Earth_left3.png" id="7_muem4"]
+[ext_resource type="Texture2D" uid="uid://dh65x47ivlc6h" path="res://assets/tilesets/Earth_center2.png" id="8_dp3eg"]
+[ext_resource type="Texture2D" uid="uid://bfgewsjf2068c" path="res://assets/tilesets/Earth_left2.png" id="9_0ld40"]
+[ext_resource type="Texture2D" uid="uid://bfpo613iinnyt" path="res://assets/tilesets/Earth_left 44.png" id="10_gqmmt"]
+[ext_resource type="Texture2D" uid="uid://doiebg3cy7v65" path="res://assets/tilesets/Earth_right44.png" id="11_yc10j"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_w8x84"]
+texture = ExtResource("2_eb6dy")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jj1pn"]
+texture = ExtResource("8_dp3eg")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ef7rt"]
+texture = ExtResource("3_trceg")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_c8d61"]
+texture = ExtResource("6_jbj1t")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_rgvab"]
+texture = ExtResource("9_0ld40")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6wx62"]
+texture = ExtResource("7_muem4")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ncv67"]
+texture = ExtResource("1_ya4ey")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ui0d7"]
+texture = ExtResource("10_gqmmt")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_s4jkv"]
+texture = ExtResource("4_a8y0u")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7g7jl"]
+texture = ExtResource("5_jkv2x")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fanit"]
+texture = ExtResource("11_yc10j")
+0:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_jagsi"]
+terrain_set_0/mode = 2
+terrain_set_0/terrain_0/name = " Земля"
+terrain_set_0/terrain_0/color = Color(0.5, 0.34375, 0.25, 1)
+sources/0 = SubResource("TileSetAtlasSource_w8x84")
+sources/1 = SubResource("TileSetAtlasSource_jj1pn")
+sources/2 = SubResource("TileSetAtlasSource_c8d61")
+sources/3 = SubResource("TileSetAtlasSource_rgvab")
+sources/4 = SubResource("TileSetAtlasSource_6wx62")
+sources/5 = SubResource("TileSetAtlasSource_ncv67")
+sources/6 = SubResource("TileSetAtlasSource_ui0d7")
+sources/7 = SubResource("TileSetAtlasSource_s4jkv")
+sources/8 = SubResource("TileSetAtlasSource_7g7jl")
+sources/9 = SubResource("TileSetAtlasSource_fanit")
+sources/10 = SubResource("TileSetAtlasSource_ef7rt")
 
 [node name="Node2D" type="Node2D" unique_id=83910240]
+position = Vector2(-17, -1)
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=509730007]
+position = Vector2(17, 1)
+tile_map_data = PackedByteArray("AAAAAP//AAAAAAAAAAABAP//AAAAAAAAAAACAP//AAAAAAAAAAADAP//AAAAAAAAAAAEAP//AAAAAAAAAAAFAP//AAAAAAAAAAAGAP//AAAAAAAAAAAHAP//AAAAAAAAAAD/////AAAAAAAAAAD+////AAAAAAAAAAD9////AAAAAAAAAAD9/wAAAQAAAAAAAAD9/wEAAQAAAAAAAAD+/wEAAQAAAAAAAAD//wEAAQAAAAAAAAD//wAAAQAAAAAAAAAAAAAAAQAAAAAAAAABAAAAAQAAAAAAAAACAAAAAQAAAAAAAAADAAAAAQAAAAAAAAAEAAAAAQAAAAAAAAAFAAAAAQAAAAAAAAAGAAAAAQAAAAAAAAAHAAAAAQAAAAAAAAAHAAEAAQAAAAAAAAAGAAEAAQAAAAAAAAAFAAEAAQAAAAAAAAAEAAEAAQAAAAAAAAADAAEAAQAAAAAAAAACAAEAAQAAAAAAAAABAAEAAQAAAAAAAAAAAAEAAQAAAAAAAAD+/wAAAQAAAAAAAAD9/wIAAQAAAAAAAAD9/wMAAQAAAAAAAAD+/wMAAQAAAAAAAAD+/wIAAQAAAAAAAAD//wIAAQAAAAAAAAAAAAIAAQAAAAAAAAAAAAMAAQAAAAAAAAD//wMAAQAAAAAAAAABAAIAAQAAAAAAAAACAAIAAQAAAAAAAAACAAMAAQAAAAAAAAADAAIAAQAAAAAAAAADAAMAAQAAAAAAAAABAAMAAQAAAAAAAAAEAAMAAQAAAAAAAAAEAAIAAQAAAAAAAAAFAAMAAQAAAAAAAAAFAAIAAQAAAAAAAAAGAAIAAQAAAAAAAAAHAAIAAQAAAAAAAAAHAAMAAQAAAAAAAAAGAAMAAQAAAAAAAAAIAP//BgAAAAAAAAAIAP7/BQAAAAAAAAAJAP7/AAAAAAAAAAAKAP7/AAAAAAAAAAALAP7/AAAAAAAAAAAMAP7/AAAAAAAAAAANAP7/AAAAAAAAAAAIAAAAAQAAAAAAAAAIAAEAAQAAAAAAAAAIAAIAAQAAAAAAAAAIAAMAAQAAAAAAAAAJAAMAAQAAAAAAAAAKAAIAAQAAAAAAAAALAAIAAQAAAAAAAAAMAAIAAQAAAAAAAAAMAAEAAQAAAAAAAAAMAAAAAQAAAAAAAAANAAAAAQAAAAAAAAANAAEAAQAAAAAAAAANAAIAAQAAAAAAAAAMAAMAAQAAAAAAAAALAAMAAQAAAAAAAAANAAMAAQAAAAAAAAAKAAMAAQAAAAAAAAAKAAEAAQAAAAAAAAAJAAEAAQAAAAAAAAAJAAAAAQAAAAAAAAAJAP//AQAAAAAAAAAKAP//AQAAAAAAAAALAP//AQAAAAAAAAALAAAAAQAAAAAAAAALAAEAAQAAAAAAAAAKAAAAAQAAAAAAAAAJAAIAAQAAAAAAAAANAP//AQAAAAAAAAAMAP//AQAAAAAAAAD8////BQAAAAAAAAD8/wAAAwAAAAAAAAD8/wEAAwAAAAAAAAD8/wIAAwAAAAAAAAD8/wMAAwAAAAAAAAAOAP//BwAAAAAAAAAOAAAABwAAAAAAAAAOAAEABwAAAAAAAAAOAAIABwAAAAAAAAAOAAMABwAAAAAAAAAOAP7/CgAAAAAAAAA=")
+tile_set = SubResource("TileSet_jagsi")
+
+[node name="Camera2D" type="Camera2D" parent="TileMapLayer" unique_id=2070922801]
+position = Vector2(93, -28)
+zoom = Vector2(4, 4)
